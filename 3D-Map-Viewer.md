@@ -92,7 +92,7 @@ The last thing to do is repeat all the above steps for every collision layer and
   </tr>
 </table>
 
-[Result](https://imgur.com/Fb9D6XV)
+[<img src="https://res.cloudinary.com/marcomontalbano/image/upload/v1578995551/video_to_markdown/images/video--31ce9053ef260448b82c5915e61ce161-c05b58ac6eb4c4700831b2b3070cd403.jpg" width="40%">](https://i.imgur.com/Fb9D6XV.mp4 "result")
 
 ## Next steps
 
